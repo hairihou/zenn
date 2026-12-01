@@ -2,11 +2,11 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["local>hairihou/renovate-config", "group:allNonMajor"],
   "assignees": ["hairihou"],
+  "assignAutomerge": true,
   "automerge": true,
   "draftPR": false,
   "major": {
     "automerge": false
   },
-  "rebaseWhen": "conflicted",
   "schedule": ["on sunday and wednesday"]
 }
