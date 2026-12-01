@@ -1,6 +1,6 @@
 [tools]
-hk = "2.14.0"
-pnpm = "12.23.0"
+hk = "2.15.0"
+pnpm = "12.24.0"
 
 [env]
 _.path = ["node_modules/.bin"]

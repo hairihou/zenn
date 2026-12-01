@@ -9,12 +9,12 @@
   },
   "devDependencies": {
     "oxfmt": "^0.80.0",
-    "zenn-cli": "^0.5.16"
+    "zenn-cli": "^0.5.17"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "download"
     }
   }
