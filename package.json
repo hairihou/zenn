@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "oxfmt": "^0.82.0",
-    "zenn-cli": "^0.5.19"
+    "zenn-cli": "^0.5.20"
   },
   "devEngines": {
     "runtime": {
