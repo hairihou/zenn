@@ -8,7 +8,7 @@
     "preview": "zenn preview"
   },
   "devDependencies": {
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "zenn-cli": "^0.5.20"
   },
   "devEngines": {
